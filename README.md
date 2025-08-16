@@ -1,8 +1,8 @@
 # Airport Monte Carlo Simulation Dashboard
 
-A production-quality Streamlit dashboard for running Monte Carlo simulations on airport commercial optimization projects. This dashboard implements a detailed financial model with configurable parameters, multiple sampling methods, and comprehensive result analysis.
+A Streamlit dashboard for running Monte Carlo simulations on airport commercial optimization projects. This dashboard implements a detailed financial model with configurable parameters, multiple sampling methods, and comprehensive result analysis.
 
-## 🚀 Features
+## Features
 
 ### **Core Simulation**
 - **15-year financial horizon** with configurable parameters
@@ -62,7 +62,7 @@ pip install -r requirements.txt
 - `pydantic>=2.6` - Data validation
 - `joblib>=1.3` - Caching and parallel processing
 
-## 🚀 Usage
+## Usage
 
 ### **Start the Dashboard**
 ```bash
@@ -83,7 +83,7 @@ Open your browser and navigate to: `http://localhost:8501`
 4. **View results** in the Results tab
 5. **Analyze sensitivity** in the Sensitivity & Stress tab
 
-## 📊 Default Parameters
+## Default Parameters
 
 | Parameter | Value | Description |
 |-----------|-------|-------------|
@@ -96,7 +96,7 @@ Open your browser and navigate to: `http://localhost:8501`
 | **Horizon** | 15 years | Project lifetime |
 | **Runs** | 50,000 | Monte Carlo iterations |
 
-## 🔧 Configuration
+## Configuration
 
 ### **Parameter Ranges**
 - **Capex**: Triangular distribution for asymmetric risk modeling
@@ -123,7 +123,7 @@ Open your browser and navigate to: `http://localhost:8501`
 - **NPV Histogram**: Net present value distribution
 - **Tornado Chart**: Sensitivity analysis
 
-## 🧪 Testing
+## Testing
 
 Run the test suite to verify functionality:
 ```bash
@@ -172,7 +172,7 @@ mc-dashboard/
 - **Latin Hypercube Sampling**: For improved coverage
 - **Spearman correlation**: For sensitivity analysis
 
-## 🚨 Troubleshooting
+## Troubleshooting
 
 ### **Common Issues**
 1. **Port conflicts**: Use `--server.port <port>` to specify different port
@@ -189,7 +189,7 @@ mc-dashboard/
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
-## 🤝 Contributing
+## Contributing
 
 1. Fork the repository
 2. Create a feature branch
@@ -197,7 +197,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 4. Add tests if applicable
 5. Submit a pull request
 
-## 📞 Support
+## Support
 
 For issues and questions:
 - Create a GitHub issue
